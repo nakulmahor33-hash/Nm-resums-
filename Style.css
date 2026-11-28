@@ -1,0 +1,252 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+#template {
+  padding: 10px;
+  margin: 10px 0;
+  width: 100%;
+  font-size: 16px;
+  border: 2px solid #333;
+  border-radius: 6px;
+  background: white;
+}
+#output {
+    margin-top: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+#output h1 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+#output h3 {
+    border-bottom: 2px solid #2874a6;
+    padding-bottom: 5px;
+    margin-top: 18px;
+}
+
+#output p {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+#output button {
+    background: #2874a6;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+}
+
+h1 {
+    color: #17365D;
+    text-align: center;
+}
+
+button {
+    background: #17365D;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 8px;
+}
+
+button:hover {
+    background: #2874A6;
+}
+
+input, textarea, select {
+    border: 1px solid #b0bec5;
+    border-radius: 6px;
+    padding: 10px;
+    margin: 6px 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+.welcome-section {
+    text-align: center;
+    background: #17365D;
+    color: white;
+    padding: 30px 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.welcome-section h1 {
+    color: white;
+}
+
+.welcome-section p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.welcome-section button {
+    background: #ffffff;
+    color: #17365D;
+}
+#about, #contact {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#about h2, #contact h2 {
+    color: #17365D;
+}
+
+footer {
+    background: #17365D;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+.navbar {
+    background: #17365D;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-radius: 8px;
+}
+
+.navbar h2 {
+    color: white;
+    margin: 5px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #FFD700;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+input, textarea, select {
+    width: 100%;
+    margin: 8px 0;
+}
+
+.navbar {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+}
+
+.navbar a {
+    display: inline-block;
+    margin: 8px;
+}
+
+.welcome-section {
+    width: 100%;
+    padding: 20px 10px;
+}
+
+#about, #contact {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .welcome-section h1 {
+        font-size: 24px;
+    }
+
+    .navbar h2 {
+        font-size: 21px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
+/* Login Page Design */
+
+#loginPage, #signupPage {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+#loginPage h1, #signupPage h1 {
+    color: #17365D;
+}
+
+#loginPage input, #signupPage input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+#loginPage button, #signupPage button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    background: #17365D;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+#loginPage button:hover, #signupPage button:hover {
+    background: #2874A6;
+}
+
+/* Login first */
+
+#signupPage {
+    display: none;
+}
+
+.navbar, .welcome-section, .container,
+#about, #contact, footer {
+    display: none;
+}
