@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginPage">
+    <h1>Welcome Back!</h1>
+    <h2>Resume Builder Login</h2>
+
+    <input type="text" id="loginName" placeholder="Enter Your Name">
+
+    <input type="email" id="loginEmail" placeholder="Enter Your Email">
+
+    <input type="password" id="loginPassword" placeholder="Enter Password">
+
+    <button type="button" onclick="loginUser()">Login</button>
+
+    <p>Don't have an account?</p>
+    <button type="button" onclick="showSignup()">Sign Up</button>
+</div>
+
+<div id="signupPage" style="display:none;">
+    <h1>Create Account</h1>
+
+    <input type="text" id="signupName" placeholder="Full Name">
+
+    <input type="email" id="signupEmail" placeholder="Email Address">
+
+    <input type="password" id="signupPassword" placeholder="Create Password">
+
+    <button type="button" onclick="signupUser()">Create Account</button>
+
+    <button type="button" onclick="showLogin()">Back to Login</button>
+</div>
+ 
+<button type="button" onclick="logoutUser()">Logout</button>
+  
+<nav class="navbar">
+<h2>Resume Builder</h2>
+<div>
+<a href="#about">About</a>
+<a href="#resumeForm">Create Resume</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<div class="welcome-section">
+<h1>Welcome to Resume Builder</h1>
+<p>Create Your Professional Resume in Minutes!</p>
+<p>Build, Customize and Download Your Resume Easily.</p>
+<a href="#resumeForm">
+<button type="button">Create Resume Now</button>
+</a>
+</div>
+
+<div class="container">
+<h1>Resume Builder</h1>
+
+<form id="resumeForm">
+<input type="text" id="name" placeholder="Enter Your Name" required>
+
+<input type="email" id="email" placeholder="Enter Your Email" required>
+
+<input type="text" id="phone" placeholder="Enter Your Phone">
+
+<input type="text" id="address" placeholder="Enter Your Address">
+
+<label>Upload Your Photo</label>
+<input type="file" id="photo" accept="image/*">
+
+<textarea id="objective" placeholder="Career Objective"></textarea>
+<textarea id="education" placeholder="Education"></textarea>
+<textarea id="skills" placeholder="Your Skills"></textarea>
+<textarea id="experience" placeholder="Work Experience"></textarea>
+
+<textarea id="personal" placeholder="Personal Details"></textarea>
+
+<textarea id="languages" placeholder="Languages Known"></textarea>
+
+<textarea id="hobbies" placeholder="Your Hobbies"></textarea>
+  
+<button type="submit">Generate Resume</button>
+<button type="reset">Clear All Details</button>
+
+<h3>Choose Resume Template</h3>
+
+<select id="template">
+<option value="professional">Professional</option>
+<option value="modern">Modern</option>
+<option value="simple">Simple</option>
+</select>
+</form>
+
+<div id="output"></div>
+</div>
+
+<section id="about">
+<h2>About Us</h2>
+<p>Resume Builder is a simple and user-friendly website. It helps users create professional resumes easily. Users can choose templates, upload photos and download resumes as PDF.</p>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: resumebuilder@gmail.com</p>
+<p>Website: Resume Builder</p>
+</section>
+
+<footer>
+<p>© 2026 Resume Builder | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
